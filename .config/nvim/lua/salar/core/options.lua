@@ -6,8 +6,8 @@ opt.relativenumber = true
 opt.number = true
 
 -- tabs / indentation
-opt.tabstop = 8
-opt.shiftwidth = 8
+opt.tabstop = 4
+opt.shiftwidth = 4
 opt.expandtab = false
 opt.autoindent = true
 opt.smartindent = true

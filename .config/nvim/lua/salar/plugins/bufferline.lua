@@ -42,9 +42,11 @@ return {
 			-- local base_fg = (tabline and tabline.fg) or normal.fg
 			-- local selected_bg = (tabline_sel and tabline_sel.bg) or normal.bg or base_bg
 			-- local selected_fg = (tabline_sel and tabline_sel.fg) or normal.fg
-			local base_bg = "NONE"
+			-- local base_bg = "NONE"
+			local base_bg = "#1e2030"
 			local base_fg = (tabline and tabline.fg) or normal.fg
-			local selected_bg = "NONE"
+			local selected_bg = "#3b4261"
+			-- local selected_bg = "NONE"
 			local selected_fg = (tabline_sel and tabline_sel.fg) or normal.fg
 
 			vim.api.nvim_set_hl(0, "BufferLineBackground", { bg = base_bg, fg = base_fg })
@@ -56,16 +58,18 @@ return {
 			vim.api.nvim_set_hl(0, "BufferLineModified", { bg = base_bg, fg = fg_or_nil("DiagnosticWarn") or base_fg })
 			vim.api.nvim_set_hl(0, "BufferLineModifiedVisible", { bg = base_bg, fg = fg_or_nil("DiagnosticWarn") or base_fg })
 			vim.api.nvim_set_hl(0, "BufferLineModifiedSelected", { bg = selected_bg, fg = fg_or_nil("DiagnosticWarn") or selected_fg })
-			vim.api.nvim_set_hl(0, "BufferLineSeparator", { bg = base_bg, fg = base_bg })
-			vim.api.nvim_set_hl(0, "BufferLineSeparatorVisible", { bg = base_bg, fg = base_bg })
-			vim.api.nvim_set_hl(0, "BufferLineSeparatorSelected", { bg = selected_bg, fg = selected_bg })
+			-- separator fg must differ from tab bg, or the separator shape is invisible
+			local separator_fg = normal.bg or "#000000"
+			vim.api.nvim_set_hl(0, "BufferLineSeparator", { bg = base_bg, fg = separator_fg })
+			vim.api.nvim_set_hl(0, "BufferLineSeparatorVisible", { bg = base_bg, fg = separator_fg })
+			vim.api.nvim_set_hl(0, "BufferLineSeparatorSelected", { bg = selected_bg, fg = separator_fg })
 			vim.api.nvim_set_hl(0, "BufferLineIndicatorSelected", { bg = selected_bg, fg = fg_or_nil("Special") or selected_fg })
 		end
 
 		local options = {
 			options = {
 				mode = "buffers",
-				separator_style = "thin",
+				separator_style = "thick",
 				always_show_bufferline = true,
 				sort_by = "insert_after_current",
 				diagnostics = false,

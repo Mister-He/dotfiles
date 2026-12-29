@@ -1,0 +1,53 @@
+2026-12-02T03:50:58.766248Z  INFO herdr::server::headless::bootstrap: server using persistent user service context
+2026-12-02T03:50:58.766547Z  INFO herdr::platform::macos: raised server file descriptor soft limit previous=2560 target=8192
+2026-12-02T03:50:58.766883Z  INFO herdr::api::server: api server listening path=/Users/heyichen/.config/herdr/herdr.sock
+2026-12-02T03:50:58.768034Z  INFO herdr::persist::io: session file is missing event="persist.restore" subsystem="persist" outcome="missing" path=/Users/heyichen/.config/herdr/session.json
+2026-12-02T03:50:58.768184Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-12-02T03:50:58.800803Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-12-02T03:50:58.802897Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=40 cols=119 scrollback_limit_bytes=10000000
+2026-12-02T03:50:58.811846Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=76056
+2026-12-02T03:50:58.812898Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w1" pane_id=1
+2026-12-02T03:50:58.812912Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-12-02T03:50:58.812920Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-12-02T03:50:58.812926Z  INFO herdr::server::headless::bootstrap: created startup workspace cwd=/Users/heyichen/Documents/Work/DEMOS-MISCAN-Lung
+2026-12-02T03:50:58.813080Z  INFO herdr::server::headless: client protocol socket listening path=/Users/heyichen/.config/herdr/herdr-client.sock
+2026-12-02T03:50:58.813156Z  INFO herdr::server::headless::bootstrap: herdr server started api_socket=/Users/heyichen/.config/herdr/herdr.sock client_socket=/Users/heyichen/.config/herdr/herdr-client.sock
+2026-12-02T03:50:58.813427Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=76033
+2026-12-02T03:50:59.111994Z  INFO herdr::server::headless: client connected client_id=2 cols=129 rows=49 cell_width_px=17 cell_height_px=33 surface_active=true render_encoding=SemanticFrame
+2026-12-02T03:51:03.836406Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/Users/heyichen/.config/herdr/session.json backup_path=/Users/heyichen/.config/herdr/session-snapshots/session-000000000000000000001796183463828408000-76033-0.json
+2026-12-02T03:51:03.836650Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/heyichen/.config/herdr/session.json workspaces=1
+2026-12-02T03:51:15.515228Z  INFO herdr::logging: integration action finished event="integration.action" subsystem="integration" outcome="ok" action="install" target="claude"
+2026-12-02T03:51:15.526892Z  INFO herdr::logging: integration action finished event="integration.action" subsystem="integration" outcome="ok" action="install" target="codex"
+2026-12-02T03:51:15.531648Z  INFO herdr::logging: integration action finished event="integration.action" subsystem="integration" outcome="ok" action="install" target="copilot"
+2026-12-02T03:51:15.542218Z  INFO herdr::logging: integration action finished event="integration.action" subsystem="integration" outcome="ok" action="install" target="opencode"
+2026-12-02T03:51:27.736680Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 0, signal: None }"
+2026-12-02T03:51:27.736904Z  INFO herdr::pane: pane session terminated pane=1 pid=76056 signal=Hangup
+2026-12-02T03:51:27.737085Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=49 cols=128 scrollback_limit_bytes=10000000
+2026-12-02T03:51:27.743021Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=76745
+2026-12-02T03:51:27.743326Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w2" pane_id=2
+2026-12-02T03:51:27.743338Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-12-02T03:51:27.743347Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-12-02T03:51:32.758916Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/heyichen/.config/herdr/session.json workspaces=1
+2026-12-02T03:51:33.793688Z  INFO herdr::server::headless: client detached client_id=2
+2026-12-02T04:20:58.792757Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-12-02T04:50:58.783932Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-12-02T04:51:42.127570Z  INFO herdr::server::headless: client connected client_id=4 cols=129 rows=49 cell_width_px=17 cell_height_px=33 surface_active=true render_encoding=SemanticFrame
+2026-12-02T04:51:52.215390Z  INFO herdr::server::headless: client detached client_id=4
+2026-12-02T05:09:46.293397Z  INFO herdr::server::headless: client connected client_id=6 cols=129 rows=49 cell_width_px=17 cell_height_px=33 surface_active=true render_encoding=SemanticFrame
+2026-12-02T05:10:59.908521Z  INFO herdr::server::headless: client detached client_id=6
+2026-12-02T07:09:54.121038Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-12-02T07:39:54.112724Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-12-02T08:09:54.104566Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-12-02T08:14:13.361811Z  INFO herdr::server::headless: client connected client_id=8 cols=129 rows=49 cell_width_px=17 cell_height_px=33 surface_active=true render_encoding=SemanticFrame
+2026-12-02T08:14:16.060737Z  INFO herdr::server::headless: client detached client_id=8
+2026-12-02T08:14:20.847379Z  INFO herdr::server::headless: client connected client_id=10 cols=129 rows=49 cell_width_px=17 cell_height_px=33 surface_active=true render_encoding=SemanticFrame
+2026-12-02T08:14:31.846305Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 0, signal: None }"
+2026-12-02T08:14:31.847323Z  INFO herdr::pane: pane session terminated pane=2 pid=76745 signal=Hangup
+2026-12-02T08:14:31.847938Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=49 cols=128 scrollback_limit_bytes=10000000
+2026-12-02T08:14:31.852369Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=84728
+2026-12-02T08:14:31.852814Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w3" pane_id=3
+2026-12-02T08:14:31.852833Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w3"
+2026-12-02T08:14:31.852843Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-12-02T08:14:35.171683Z  INFO herdr::server::headless: client detached client_id=10
+2026-12-02T08:14:36.873957Z  INFO herdr::persist::writer: preserved session recovery copy event="persist.backup" subsystem="persist" outcome="ok" path=/Users/heyichen/.config/herdr/session.json backup_path=/Users/heyichen/.config/herdr/session-snapshots/session-000000000000000000001796199276861298000-76033-0.json
+2026-12-02T08:14:36.886704Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/heyichen/.config/herdr/session.json workspaces=1

@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "command": "finalize",
+  "status": "pass",
+  "type": "explainer",
+  "quality": "showcase",
+  "specification": {
+    "path": "/Users/heyichen/Documents/Work/dotfiles/.archify/explainer-asaki14-dotfiles-20261202-163451/candidate.archify.md",
+    "sha256": "efad8617f13b917a4be63237d9eedda47b8dd2144642a95b69c775477d606249",
+    "bytes": 4919
+  },
+  "artifact": {
+    "path": "/Users/heyichen/Documents/Work/dotfiles/.archify/explainer-asaki14-dotfiles-20261202-163451/asaki14-dotfiles.html",
+    "sha256": "32aedbf0f510e8418bc2523cb9a2936c31ee305359e68ac72bae085c9f34cc89",
+    "bytes": 942980
+  },
+  "gates": {
+    "validate": "pass",
+    "deliver": "pass",
+    "check": "pass",
+    "browser-check": "not-run"
+  },
+  "diagnostics": [],
+  "diagnosticSummary": {
+    "total": 0,
+    "shown": 0,
+    "truncated": false
+  },
+  "evidence": {
+    "receipt": "/Users/heyichen/Documents/Work/dotfiles/.archify/explainer-asaki14-dotfiles-20261202-163451/asaki14-dotfiles.finalize.json",
+    "summaryReceipt": "/Users/heyichen/Documents/Work/dotfiles/.archify/explainer-asaki14-dotfiles-20261202-163451/asaki14-dotfiles.finalize-summary.json"
+  },
+  "visualReview": "not-requested",
+  "durationMs": 1504,
+  "browserCheck": {
+    "requested": false,
+    "ran": false
+  }
+}

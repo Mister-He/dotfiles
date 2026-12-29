@@ -1,0 +1,26 @@
+2026-12-02T03:50:58.867087Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=76031
+2026-12-02T03:50:58.867130Z  INFO herdr::client: connecting to server path=/Users/heyichen/.config/herdr/herdr-client.sock
+2026-12-02T03:50:59.112002Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-02T03:51:33.794571Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=76031
+2026-12-02T04:51:41.927165Z  WARN herdr::config::io: config parse error, using defaults err=TOML parse error at line 4, column 8
+  |
+4 | unbind C-b
+  |        ^
+expected `.`, `=`
+
+2026-12-02T04:51:41.927448Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=20033
+2026-12-02T04:51:41.927469Z  INFO herdr::client: connecting to server path=/Users/heyichen/.config/herdr/herdr-client.sock
+2026-12-02T04:51:42.127644Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-02T04:51:52.216046Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=20033
+2026-12-02T05:09:46.129357Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=25089
+2026-12-02T05:09:46.129604Z  INFO herdr::client: connecting to server path=/Users/heyichen/.config/herdr/herdr-client.sock
+2026-12-02T05:09:46.293430Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-02T05:10:59.909565Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=25089
+2026-12-02T08:14:13.131358Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=84379
+2026-12-02T08:14:13.131706Z  INFO herdr::client: connecting to server path=/Users/heyichen/.config/herdr/herdr-client.sock
+2026-12-02T08:14:13.361836Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-02T08:14:16.061548Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=84379
+2026-12-02T08:14:20.722214Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=84518
+2026-12-02T08:14:20.722279Z  INFO herdr::client: connecting to server path=/Users/heyichen/.config/herdr/herdr-client.sock
+2026-12-02T08:14:20.847447Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.5
+2026-12-02T08:14:35.172547Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=84518

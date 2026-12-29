@@ -1,0 +1,208 @@
+# ============================================================
+# Defi Configuration
+# Hyper Key · Vim-style Navigation
+# ~/.config/defi/config.toml
+# ============================================================
+
+mod = "ctrl+alt+cmd"
+show_cheatsheet_on_modifier_hold = false
+
+
+# ------------------------------------------------------------
+# Layout
+# ------------------------------------------------------------
+
+[layout]
+gaps = 3
+default_column_width = 0.8
+preset_column_widths = [0.33, 0.5, 0.66, 0.8, 1.0]
+preset_window_heights = [0.33, 0.50, 0.66]
+
+center_focused_column = "on-overflow"
+always_center_single_column = true
+default_column_display = "normal"
+
+
+# ------------------------------------------------------------
+# Appearance
+# ------------------------------------------------------------
+
+[decorations.borders]
+enabled = true
+width = 3
+color = "#CC7FC8FF"
+inactive_enabled = false
+inactive_dim = 0.0
+placement = "outside"
+
+[animation]
+enabled = true
+stiffness = 800
+damping_ratio = 0.9
+
+[overview]
+zoom = 0.5
+search_bar = false
+
+[menu_bar]
+enabled = true
+workspace_style = "name"
+indicator = "dot"
+inactive_style = "filled"
+show = "current"
+columns = false
+
+
+# ------------------------------------------------------------
+# Mouse & Trackpad
+# ------------------------------------------------------------
+
+[input]
+focus_follows_mouse = false
+mouse_follows_focus = false
+mod_drag_moves_windows = true
+
+scroll_gestures = true
+scroll_gesture_modifier = "mod"
+scroll_gesture_fingers = 2
+scroll_gesture_snap = true
+
+
+# ------------------------------------------------------------
+# Workspaces
+# ------------------------------------------------------------
+
+[workspaces]
+names = ["dev", "web", "chat"]
+default = "dev"
+show_name_on_switch = true
+
+
+# ------------------------------------------------------------
+# Keybindings
+# ------------------------------------------------------------
+
+[keys]
+
+# Focus: Vim hjkl
+"mod-h" = "focus-column left"
+"mod-j" = "focus-window down"
+"mod-k" = "focus-window up"
+"mod-l" = "focus-column right"
+
+# Jump to first / last column: inspired by Vim gg / G
+"mod-g" = "focus-column first"
+"mod-shift-g" = "focus-column last"
+
+# Jump back to previous window
+"mod-b" = "focus-window-previous"
+
+# Move columns / windows: Shift + hjkl
+"mod-shift-h" = "move-column left"
+"mod-shift-j" = "move-window down"
+"mod-shift-k" = "move-window up"
+"mod-shift-l" = "move-column right"
+
+# Workspace navigation
+"mod-i" = "focus-workspace up"
+"mod-u" = "focus-workspace down"
+"mod-shift-b" = "focus-workspace-previous"
+
+"mod-1" = "focus-workspace-position 1"
+"mod-2" = "focus-workspace-position 2"
+"mod-3" = "focus-workspace-position 3"
+"mod-4" = "focus-workspace-position 4"
+"mod-5" = "focus-workspace-position 5"
+
+# Move column to another workspace
+"mod-shift-i" = "move-column-to-workspace up"
+"mod-shift-u" = "move-column-to-workspace down"
+
+"mod-shift-1" = "move-column-to-workspace-position 1"
+"mod-shift-2" = "move-column-to-workspace-position 2"
+"mod-shift-3" = "move-column-to-workspace-position 3"
+"mod-shift-4" = "move-column-to-workspace-position 4"
+"mod-shift-5" = "move-column-to-workspace-position 5"
+
+# Window width
+"mod-f" = "maximize-column"
+"mod-r" = "cycle-width next"
+"mod-shift-r" = "cycle-width previous"
+
+"mod-minus" = "set-column-width -5%"
+"mod-equal" = "set-column-width +5%"
+
+# Window height
+"mod-shift-minus" = "set-window-height -5%"
+"mod-shift-equal" = "set-window-height +5%"
+"mod-shift-e" = "reset-window-height"
+
+# Centering: similar to Vim zz
+"mod-z" = "center-column"
+"mod-shift-z" = "center-visible-columns"
+
+# Stack / split
+"mod-leftbracket" = "consume-or-expel-window left"
+"mod-rightbracket" = "consume-or-expel-window right"
+
+"mod-semicolon" = "join-window left"
+"mod-quote" = "join-window right"
+"mod-period" = "unjoin-windows"
+
+# Toggle tabbed column
+"mod-w" = "toggle-column-tabbed-display"
+
+# Floating windows
+"mod-v" = "toggle-floating"
+"mod-shift-v" = "activate-floating"
+
+# Pinned columns
+"mod-p" = "pin-column left"
+"mod-shift-p" = "pin-column right"
+
+# Scratchpad
+"mod-s" = "toggle-scratchpad"
+"mod-shift-s" = "toggle-scratchpad-window"
+
+# Multiple monitors
+"mod-m" = "focus-monitor next"
+"mod-shift-m" = "move-column-to-monitor next"
+
+# Overview & utilities
+"mod-o" = "toggle-overview"
+"mod-slash" = "toggle-cheatsheet"
+
+# Close window: similar to Vim :q
+"mod-shift-q" = "close-window"
+
+# Launch a new Kitty instance
+"mod-return" = "spawn-sh open -na kitty"
+
+# Set column width to 50%
+"mod-e" = "set-column-width 50%"
+
+# Expand into remaining space
+"mod-shift-f" = "expand-column-to-available-width"
+
+
+# ------------------------------------------------------------
+# Application Rules
+# Optional: uncomment if automatic assignment is desired
+# ------------------------------------------------------------
+
+# [[rules]]
+# app_id = "net.kovidgoyal.kitty"
+# workspace = "dev"
+
+# [[rules]]
+# app_id = "com.google.Chrome"
+# workspace = "web"
+
+# [[rules]]
+# app_id = "com.microsoft.Word"
+# workspace = "research"
+
+# [[rules]]
+# app_id = "net.sourceforge.skim-app.skim"
+# workspace = "research"
+

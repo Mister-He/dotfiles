@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "receiptId": "0af3c5dd-97d3-4f3a-bbc8-a66bfaf89d0b",
+  "status": "current",
+  "command": "deliver",
+  "type": "explainer",
+  "input": "/Users/heyichen/Documents/Work/dotfiles/.archify/explainer-asaki14-dotfiles-20261202-163451/candidate.archify.md",
+  "output": "/Users/heyichen/Documents/Work/dotfiles/.archify/explainer-asaki14-dotfiles-20261202-163451/asaki14-dotfiles.html",
+  "specification": {
+    "sha256": "efad8617f13b917a4be63237d9eedda47b8dd2144642a95b69c775477d606249",
+    "bytes": 4919
+  },
+  "artifact": {
+    "sha256": "32aedbf0f510e8418bc2523cb9a2936c31ee305359e68ac72bae085c9f34cc89",
+    "bytes": 942980
+  },
+  "explainer": {
+    "preparedSha256": "08e745ee169349a01720951658bec93606faabf0df55f59bfd101bad44c1adaa",
+    "dependencies": [
+      {
+        "kind": "diagram-spec",
+        "id": "install-flow",
+        "inline": true,
+        "sha256": "3703a83c704cf07ad4627c477faa3dc98b03e9e08cec1fa06d0fd34812197d61",
+        "bytes": 1082
+      },
+      {
+        "kind": "diagram-spec",
+        "id": "desktop-stack",
+        "inline": true,
+        "sha256": "1e1d7ba2326200b93c9df89b3fd01a06710a3788f3588e907d72df7d75018e20",
+        "bytes": 1015
+      }
+    ]
+  }
+}

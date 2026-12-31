@@ -1,0 +1,8 @@
+{
+  "plugins": {
+    "opencode.nvim": {
+      "rev": "06770e2e3618b82703e3e7af1f2d5dc67bde0002",
+      "src": "https://github.com/nickjvandyke/opencode.nvim"
+    }
+  }
+}
